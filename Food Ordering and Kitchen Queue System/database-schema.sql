@@ -1,10 +1,10 @@
 -- Smacks Bistro ordering system schema for MySQL / MariaDB.
 -- Import this script into the local server using SQLyog.
-CREATE DATABASE IF NOT EXISTS smacks_bistro
+CREATE DATABASE IF NOT EXISTS new_smacks_bistro
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
-USE smacks_bistro;
+USE new_smacks_bistro;
 
 CREATE TABLE IF NOT EXISTS app_settings (
   setting_key VARCHAR(100) NOT NULL,

@@ -16,22 +16,15 @@ namespace Food_Ordering_and_Kitchen_Queue_System
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            if (!MySqlDatabase.IsConfigured)
+            try
             {
-                using (var setup = new DatabaseSetupForm())
-                    if (setup.ShowDialog() != DialogResult.OK) return;
+                using (MySqlDatabase.OpenConnection()) { }
             }
-            else
+            catch (Exception exception)
             {
-                try { using (MySqlDatabase.OpenConnection()) { } }
-                catch (Exception exception)
-                {
-                    MessageBox.Show("Could not connect to the Smacks Bistro database. Reopen the database setup or check that XAMPP MySQL is running.\n\n" + exception.Message,
-                        "Database connection", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    MySqlDatabase.ClearSettings();
-                    using (var setup = new DatabaseSetupForm())
-                        if (setup.ShowDialog() != DialogResult.OK) return;
-                }
+                MessageBox.Show("Could not connect to the Smacks Bistro MySQL database. Check that XAMPP MySQL is running and this Windows account has valid saved connection settings and permissions.\n\n" + exception.Message,
+                    "Database connection", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
             }
             try
             {
@@ -39,7 +32,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
             }
             catch (Exception exception)
             {
-                MessageBox.Show("Could not prepare the Smacks Bistro database. Run database-schema.sql and database-user-setup-template.sql in SQLyog, then check the app database user's permissions.\n\n" + exception.Message,
+                MessageBox.Show("Could not prepare the new_smacks_bistro database. Run database-schema.sql and database-user-setup-template.sql in SQLyog, then check the app database user's permissions.\n\n" + exception.Message,
                     "Database setup", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }

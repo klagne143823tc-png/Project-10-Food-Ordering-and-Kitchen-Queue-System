@@ -66,9 +66,6 @@
     </Compile>
     <Compile Include="FoodMenuItem.cs" />
     <Compile Include="MySqlDatabase.cs" />
-    <Compile Include="DatabaseSetupForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="FoodMenuCatalog.cs" />
     <Compile Include="RestaurantOrderStore.cs" />
     <Compile Include="MenuItemCard.cs">

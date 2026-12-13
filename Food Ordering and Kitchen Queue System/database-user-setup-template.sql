@@ -3,5 +3,5 @@
 -- Do not commit your real password or send it in chat.
 CREATE USER IF NOT EXISTS 'smacks_app'@'127.0.0.1'
   IDENTIFIED BY 'REPLACE_WITH_A_STRONG_PASSWORD';
-GRANT SELECT, INSERT, UPDATE, DELETE ON smacks_bistro.* TO 'smacks_app'@'127.0.0.1';
+GRANT SELECT, INSERT, UPDATE, DELETE ON new_smacks_bistro.* TO 'smacks_app'@'127.0.0.1';
 FLUSH PRIVILEGES;

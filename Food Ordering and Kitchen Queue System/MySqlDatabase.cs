@@ -24,13 +24,6 @@ namespace Food_Ordering_and_Kitchen_Queue_System
             get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "FoodOrderingKitchenQueue", "mysql.dat"); }
         }
 
-        public static bool IsConfigured { get { return File.Exists(SettingsPath); } }
-
-        public static void ClearSettings()
-        {
-            if (File.Exists(SettingsPath)) File.Delete(SettingsPath);
-        }
-
         public static void ImportLegacyData()
         {
             string appData = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "FoodOrderingKitchenQueue");
@@ -145,7 +138,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
             {
                 Server = settings.Host,
                 Port = 3306,
-                Database = "smacks_bistro",
+                Database = "new_smacks_bistro",
                 UserID = settings.User,
                 Password = settings.Password,
                 ConnectionTimeout = 5,
@@ -156,19 +149,6 @@ namespace Food_Ordering_and_Kitchen_Queue_System
             var connection = new MySqlConnection(builder.ConnectionString);
             connection.Open();
             return connection;
-        }
-
-        public static void SaveSettings(string host, string user, string password)
-        {
-            if (String.IsNullOrWhiteSpace(host)) throw new ArgumentException("Enter the MySQL server address.", "host");
-            if (String.IsNullOrWhiteSpace(user)) throw new ArgumentException("Enter the MySQL username.", "user");
-            if (String.IsNullOrEmpty(password)) throw new ArgumentException("Enter the MySQL password.", "password");
-            byte[] plain = Encoding.UTF8.GetBytes((host.Trim()) + "\n" + user.Trim() + "\n" + password);
-            byte[] encrypted = ProtectedData.Protect(plain, null, DataProtectionScope.CurrentUser);
-            string directory = Path.GetDirectoryName(SettingsPath);
-            Directory.CreateDirectory(directory);
-            File.WriteAllBytes(SettingsPath, encrypted);
-            Array.Clear(plain, 0, plain.Length);
         }
 
         private static Settings ReadSettings()
