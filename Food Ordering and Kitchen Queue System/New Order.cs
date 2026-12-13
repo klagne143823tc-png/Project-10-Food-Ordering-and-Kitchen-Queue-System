@@ -17,7 +17,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
         {
             InitializeComponent();
             if (LicenseManager.UsageMode == LicenseUsageMode.Designtime) return;
-            AppScreenBuilder.Build(this, "New order");
+            AppScreenBuilder.Build(this, "Order");
         }
     }
 
@@ -68,7 +68,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                 DrawText(e.Graphics, "Food Ordering", bold, inkBrush, new RectangleF(84, 25, 136, 25));
                 DrawText(e.Graphics, "& Kitchen Queue", regular, mutedBrush, new RectangleF(84, 51, 136, 25));
 
-                string[] nav = { "Dashboard", "New order", "Kitchen queue", "Ready orders", "Menu", "Reports" };
+                string[] nav = { "Dashboard", "Order", "Kitchen queue", "Ready orders", "Menu", "Reports" };
                 for (int i = 0; i < nav.Length; i++)
                 {
                     RectangleF bounds = new RectangleF(14, 112 + i * 58, 202, 48);
@@ -76,7 +76,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                     DrawText(e.Graphics, nav[i], i == 1 ? bold : regular, i == 1 ? greenBrush : mutedBrush, new RectangleF(bounds.X + 14, bounds.Y, bounds.Width - 20, bounds.Height), StringAlignment.Near, StringAlignment.Center);
                 }
 
-                DrawText(e.Graphics, "New order", title, inkBrush, new RectangleF(260, 20, 740, 54));
+                DrawText(e.Graphics, "Order", title, inkBrush, new RectangleF(260, 20, 740, 54));
                 DrawText(e.Graphics, "Choose items, set the order type, then send it to the kitchen.", regular, mutedBrush, new RectangleF(262, 74, 750, 26));
                 DrawBox(e.Graphics, white, linePen, new RectangleF(260, 111, 770, 40));
                 DrawText(e.Graphics, "Search items", regular, mutedBrush, new RectangleF(276, 111, 730, 40));

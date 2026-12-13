@@ -38,7 +38,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                 sidebarLogo.Disposed += delegate { if (sidebarLogo.Image != null) sidebarLogo.Image.Dispose(); };
                 sidebar.Controls.Add(sidebarLogo);
             }
-            string[] links = { "Dashboard", "New order", "Kitchen queue", "Ready orders", "Menu", "Reports" };
+            string[] links = { "Dashboard", "Order", "Kitchen queue", "Ready orders", "Menu", "Reports" };
             int visibleLinkIndex = 0;
             for (int i = 0; i < links.Length; i++)
             {
@@ -519,7 +519,8 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                     ? table.SelectedIndex >= 0 && table.SelectedItem.ToString() != "No tables available"
                     : !String.IsNullOrWhiteSpace(customer.Text);
                 pay.Enabled = total > 0m && hasDestination && !orderLocked && (currentOrder == null || !currentOrder.IsPaid);
-                send.Enabled = total > 0m && hasDestination && (currentOrder == null || currentOrder.Status == "Draft");
+                // The kitchen button only works after the payment has been recorded.
+                send.Enabled = total > 0m && hasDestination && currentOrder != null && currentOrder.IsPaid && currentOrder.Status == "Draft";
                 foreach (Control control in cartItems.Controls)
                     if (control is Button) control.Enabled = !orderLocked;
             };
@@ -593,6 +594,8 @@ namespace Food_Ordering_and_Kitchen_Queue_System
             }
             Action arrangeCards = delegate
             {
+                flow.AutoScrollPosition = Point.Empty;   // this is the new line
+
                 var visibleCards = cards.FindAll(card => card.Visible);
                 const int cardWidth = 232;
                 const int cardHeight = 232;
@@ -602,8 +605,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                 for (int rowStart = 0; rowStart < visibleCards.Count; rowStart += columns)
                 {
                     int rowCount = Math.Min(columns, visibleCards.Count - rowStart);
-                    int rowWidth = rowCount * cardWidth + (rowCount - 1) * horizontalGap;
-                    int startX = Math.Max(0, (flow.ClientSize.Width - rowWidth) / 2);
+                    int startX = 0;   // cards start at the left
                     int row = rowStart / columns;
                     for (int column = 0; column < rowCount; column++)
                         visibleCards[rowStart + column].Location = new Point(startX + column * (cardWidth + horizontalGap), row * (cardHeight + verticalGap));
@@ -611,8 +613,10 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                 int rowCountTotal = (visibleCards.Count + columns - 1) / columns;
                 flow.AutoScrollMinSize = new Size(0, rowCountTotal == 0 ? 0 : rowCountTotal * cardHeight + (rowCountTotal - 1) * verticalGap);
             };
+
+
             flow.ClientSizeChanged += delegate { arrangeCards(); };
-            Action<string> applyFilter = delegate(string category)
+            Action<string> applyFilter = delegate (string category)
             {
                 for (int cardIndex = 0; cardIndex < cards.Count; cardIndex++)
                 {
@@ -692,6 +696,11 @@ namespace Food_Ordering_and_Kitchen_Queue_System
             send.Click += delegate
             {
                 if (total <= 0m) return;
+                if (currentOrder == null || !currentOrder.IsPaid)
+                {
+                    MessageBox.Show(owner, "Record the payment first. An order can only be sent to the kitchen after it has been paid.", "Payment required", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    return;
+                }
                 if (selectedOrderType == 0 && (table.SelectedIndex < 0 || table.SelectedItem.ToString() == "No tables available"))
                 {
                     MessageBox.Show(owner, "No dine-in tables are available. Choose takeout or pickup, or try again after a table is free.", "No tables available", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -705,22 +714,20 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                 }
                 try
                 {
-                    if (currentOrder == null) saveDraft();
                     RestaurantOrderStore.SendToKitchen(currentOrder.Number);
-                    orderStatus.Text = "Order #" + currentOrder.Number + " sent to the kitchen queue.";
-                    orderLocked = true;
-                    table.Enabled = customer.Enabled = false;
-                    foreach (Button button in typeButtons) button.Enabled = false;
-                    cancel.Text = "New order";
-                    send.Text = "Sent to kitchen ✓";
-                    refreshCart();
                 }
                 catch (Exception exception)
                 {
                     MessageBox.Show(owner, "The order could not be sent. " + exception.Message, "Kitchen queue", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
                 }
+
+                MessageBox.Show(owner, "Order #" + currentOrder.Number + " has been sent to the kitchen.", "Sent to kitchen", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                Navigate(owner, "Dashboard");
+
             };
-            pay.Click += delegate
+
+                pay.Click += delegate
             {
                 if (total <= 0m) return;
                 if (selectedOrderType == 0 && (table.SelectedIndex < 0 || table.SelectedItem.ToString() == "No tables available"))
@@ -765,6 +772,8 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                 }
             };
             refreshCart();
+            flow.VisibleChanged += delegate { arrangeCards(); };
+            arrangeCards();
         }
 
         private static void BuildMenu(Panel root)
@@ -1060,6 +1069,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                         confirm.Enabled = true;
                         return;
                     }
+                    MessageBox.Show(root.FindForm(), "Payment of " + amountDue.ToString("₱#,##0.00") + " confirmed for order #" + orderNumber + ".", "Payment confirmed", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     root.FindForm().DialogResult = DialogResult.OK;
                     root.FindForm().Close();
                 }
@@ -1143,7 +1153,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                         if (dialog.ShowDialog(owner) != DialogResult.OK) return;
                 }
 
-                document.PrintPage += delegate(object sender, PrintPageEventArgs args)
+                document.PrintPage += delegate (object sender, PrintPageEventArgs args)
                 {
                     using (var titleFont = new Font("Segoe UI", 15F, FontStyle.Bold))
                     using (var headingFont = new Font("Segoe UI", 10F, FontStyle.Bold))
@@ -1205,6 +1215,9 @@ namespace Food_Ordering_and_Kitchen_Queue_System
         {
             var export = AddButton(root, "Export CSV", 833, 15, 132, 38, false);
             var print = AddButton(root, "Print report", 980, 15, 150, 38, true);
+            // The page heading panel is drawn over this corner, so bring the buttons to the front.
+            export.BringToFront();
+            print.BringToFront();
             var filter = AddCard(root, 20, 103, 1145, 90);
             AddLabel(filter, "From", 22, 12, 70, 22, 9F, Ink, true);
             var fromDate = new DateTimePicker { Location = new Point(22, 38), Size = new Size(180, 32), Font = new Font("Segoe UI", 9F), Format = DateTimePickerFormat.Short, Value = DateTime.Today.AddDays(-6) };
@@ -1298,7 +1311,7 @@ namespace Food_Ordering_and_Kitchen_Queue_System
                 var document = new PrintDocument();
                 document.DocumentName = "Restaurant sales report";
                 int printIndex = 0;
-                document.PrintPage += delegate(object sender, PrintPageEventArgs args)
+                document.PrintPage += delegate (object sender, PrintPageEventArgs args)
                 {
                     using (var font = new Font("Segoe UI", 10F))
                     using (var heading = new Font("Segoe UI", 16F, FontStyle.Bold))

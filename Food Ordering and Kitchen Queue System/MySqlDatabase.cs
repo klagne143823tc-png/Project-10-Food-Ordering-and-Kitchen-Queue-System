@@ -131,6 +131,27 @@ namespace Food_Ordering_and_Kitchen_Queue_System
             return DateTime.SpecifyKind(date, DateTimeKind.Unspecified);
         }
 
+
+        /// <summary>Saves the MySQL connection settings for the current Windows user.</summary>
+        public static void SaveSettings(string host, string user, string password)
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(SettingsPath));
+            byte[] plain = Encoding.UTF8.GetBytes(host + "\n" + user + "\n" + password);
+            try
+            {
+                byte[] encrypted = ProtectedData.Protect(plain, null, DataProtectionScope.CurrentUser);
+                File.WriteAllBytes(SettingsPath, encrypted);
+            }
+            finally { Array.Clear(plain, 0, plain.Length); }
+        }
+
+        /// <summary>Creates the settings file only if it doesn't exist yet. Never overwrites existing settings.</summary>
+        public static void EnsureConfigured(string host, string user, string password)
+        {
+            if (!File.Exists(SettingsPath)) SaveSettings(host, user, password);
+        }
+
+
         public static MySqlConnection OpenConnection()
         {
             Settings settings = ReadSettings();

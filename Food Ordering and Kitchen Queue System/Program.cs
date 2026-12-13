@@ -16,6 +16,20 @@ namespace Food_Ordering_and_Kitchen_Queue_System
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+
+            // Creates the saved MySQL settings for this Windows account only if missing.
+            // Uses XAMPP defaults. Put your MySQL password in the last quotes if you set one.
+            try
+            {
+                MySqlDatabase.EnsureConfigured("127.0.0.1", "root", "");
+            }
+            catch (Exception exception)
+            {
+                MessageBox.Show("Could not save the MySQL connection settings.\n\n" + exception.Message,
+                    "Database configuration", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
             try
             {
                 using (MySqlDatabase.OpenConnection()) { }
