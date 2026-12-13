@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#f7f6f2"/>
+  <rect width="232" height="900" fill="#ffffff"/>
+  <path d="M232 0v900" stroke="#e1dfd8"/>
+  <rect x="28" y="24" width="48" height="48" rx="12" fill="#0d6f52"/>
+  <text x="52" y="55" font-family="Segoe UI,Arial" font-size="22" font-weight="700" text-anchor="middle" fill="#fff">FQ</text>
+  <text x="88" y="42" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#1a1f1d">Food Ordering</text>
+  <text x="88" y="63" font-family="Segoe UI,Arial" font-size="15" fill="#606a66">&amp; Kitchen Queue</text>
+  <g font-family="Segoe UI,Arial" font-size="15" fill="#3d4642">
+    <text x="42" y="126">Dashboard</text><text x="42" y="174">New order</text><text x="42" y="222">Kitchen queue</text>
+    <text x="42" y="270">Ready orders</text><text x="42" y="318">Menu</text><text x="42" y="366">Reports</text>
+  </g>
+  <rect x="22" y="246" width="188" height="40" rx="12" fill="#e2f1ea"/>
+  <text x="42" y="271" font-family="Segoe UI,Arial" font-size="15" font-weight="600" fill="#095741">Ready orders</text>
+  <text x="42" y="820" font-family="Segoe UI,Arial" font-size="15" fill="#1a1f1d">Ana Reyes</text>
+  <text x="42" y="844" font-family="Segoe UI,Arial" font-size="13" fill="#606a66">Cashier</text>
+  <text x="268" y="70" font-family="Segoe UI,Arial" font-size="34" font-weight="700" fill="#1a1f1d">Dashboard</text>
+  <text x="270" y="98" font-family="Segoe UI,Arial" font-size="15" fill="#606a66">Sunday · sample data · restaurant operations</text>
+  <rect x="916" y="25" width="205" height="56" rx="8" fill="#e2f1ea"/>
+  <text x="929" y="47" font-family="Segoe UI,Arial" font-size="12" fill="#606a66">Project progress</text>
+  <text x="1080" y="47" font-family="Segoe UI,Arial" font-size="12" font-weight="700" fill="#095741">70%</text>
+  <rect x="929" y="57" width="176" height="9" rx="4" fill="#c7d8d0"/>
+  <rect x="929" y="57" width="123" height="9" rx="4" fill="#0d6f52"/>
+  <rect x="1163" y="25" width="228" height="50" rx="12" fill="#0d6f52"/>
+  <text x="1277" y="56" font-family="Segoe UI,Arial" font-size="16" font-weight="600" text-anchor="middle" fill="#fff">+  New order</text>
+  <g font-family="Segoe UI,Arial">
+    <g fill="#fff" stroke="#e1dfd8"><rect x="268" y="121" width="260" height="112" rx="14"/><rect x="546" y="121" width="260" height="112" rx="14"/><rect x="824" y="121" width="260" height="112" rx="14"/><rect x="1102" y="121" width="289" height="112" rx="14"/></g>
+    <g fill="#606a66" font-size="14"><text x="288" y="151">Sales today</text><text x="566" y="151">Orders today</text><text x="844" y="151">Average wait to Ready</text><text x="1122" y="151">Waiting for approval</text></g>
+    <g fill="#1a1f1d" font-size="28" font-weight="700"><text x="288" y="194">₱18,420.64</text><text x="566" y="194">52</text><text x="844" y="194">9 min</text><text x="1122" y="194">2</text></g>
+    <rect x="268" y="254" width="700" height="490" rx="16" fill="#fff" stroke="#e1dfd8"/><text x="292" y="290" font-size="20" font-weight="700" fill="#1a1f1d">Order queue</text>
+    <rect x="292" y="308" width="74" height="28" rx="14" fill="#e6eefc"/><text x="305" y="327" font-size="13" fill="#294d9b">New 3</text>
+    <rect x="374" y="308" width="100" height="28" rx="14" fill="#eee8ff"/><text x="388" y="327" font-size="13" fill="#6032a2">Accepted 1</text>
+    <rect x="482" y="308" width="112" height="28" rx="14" fill="#fff1d9"/><text x="496" y="327" font-size="13" fill="#8a4800">Preparing 1</text>
+    <g font-size="13" fill="#606a66"><text x="292" y="371">ORDER</text><text x="420" y="371">TYPE</text><text x="555" y="371">FOR</text><text x="680" y="371">WAITING</text><text x="820" y="371">STATUS</text></g>
+    <g stroke="#e5e2da"><path d="M292 385h650M292 438h650M292 491h650M292 544h650M292 597h650"/></g>
+    <g font-size="15" fill="#1a1f1d"><text x="292" y="419" font-weight="700">#1048</text><text x="420" y="419">Dine-in</text><text x="555" y="419">Table 4</text><text x="680" y="419" fill="#bb2e20">15 min · late</text><text x="820" y="419" fill="#8a4800">Preparing</text>
+    <text x="292" y="472" font-weight="700">#1049</text><text x="420" y="472">Takeout</text><text x="555" y="472">Mika R.</text><text x="680" y="472">11 min</text><text x="820" y="472" fill="#6032a2">Accepted</text>
+    <text x="292" y="525" font-weight="700">#1050</text><text x="420" y="525">Pickup</text><text x="555" y="525">Mr. Santos</text><text x="680" y="525">8 min</text><text x="820" y="525" fill="#294d9b">New</text>
+    <text x="292" y="578" font-weight="700">#1051</text><text x="420" y="578">Dine-in</text><text x="555" y="578">Table 7</text><text x="680" y="578">5 min</text><text x="820" y="578" fill="#294d9b">New</text>
+    <text x="292" y="631" font-weight="700">#1052</text><text x="420" y="631">Dine-in</text><text x="555" y="631">Table 2</text><text x="680" y="631">2 min</text><text x="820" y="631" fill="#294d9b">New</text></g>
+    <rect x="988" y="254" width="403" height="490" rx="16" fill="#fff" stroke="#e1dfd8"/><text x="1012" y="290" font-size="20" font-weight="700" fill="#1a1f1d">Sales by hour</text>
+    <path d="M1020 560h340" stroke="#d9d8d2" stroke-width="2"/>
+    <g fill="#9dcdbb"><rect x="1030" y="477" width="40" height="83" rx="7"/><rect x="1084" y="430" width="40" height="130" rx="7"/><rect x="1190" y="410" width="40" height="150" rx="7"/><rect x="1244" y="462" width="40" height="98" rx="7"/><rect x="1298" y="442" width="40" height="118" rx="7"/></g>
+    <rect x="1137" y="350" width="40" height="210" rx="7" fill="#0d6f52"/>
+    <g font-size="12" fill="#606a66"><text x="1041" y="584">10</text><text x="1095" y="584">11</text><text x="1148" y="584" fill="#095741">12 PM</text><text x="1203" y="584">1</text><text x="1258" y="584">2</text><text x="1312" y="584">3</text></g>
+    <g font-size="14" fill="#1a1f1d"><text x="1012" y="630">Dine-in</text><text x="1320" y="630">24 orders · 54%</text><text x="1012" y="672">Takeout</text><text x="1320" y="672">14 orders · 31%</text><text x="1012" y="714">Pickup</text><text x="1320" y="714">7 orders · 15%</text></g>
+  </g>
+</svg>

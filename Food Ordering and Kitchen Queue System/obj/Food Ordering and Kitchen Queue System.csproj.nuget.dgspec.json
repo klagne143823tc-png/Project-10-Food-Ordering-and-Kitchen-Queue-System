@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj",
+        "projectName": "Food Ordering and Kitchen Queue System",
+        "projectPath": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj",
+        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "configFilePaths": [
+          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "dependencies": {
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[2.6.2, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

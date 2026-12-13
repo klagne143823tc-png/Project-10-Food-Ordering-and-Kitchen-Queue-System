@@ -1,0 +1,938 @@
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ordering and Kitchen Queue System.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food_Ordering_and_Kitchen_Queue_System.Properties.Resources.resources
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food_Ordering_and_Kitchen_Queue_System.Sign.resources
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ordering and Kitchen Queue System.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ordering and Kitchen Queue System.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food_Ordering_and_Kitchen_Queue_System.Dashboard.resources
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food_Ordering_and_Kitchen_Queue_System.New_Order.resources
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ResourceFixVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuDesignVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentOptionsVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentQrVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutIconVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderPreviewVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\NewOrderDesignerFixVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\QuantityTotalVerify\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullReviewBaseline\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass1\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\AllFormsPass2\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\FullAppReview\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\KitchenQueueReview\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\WarmRestaurantTheme\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LayoutCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordToggleCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PasswordIconPositionCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageCheck2\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CalamansiImageRefresh\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionColorCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SelectionToggleCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DrinkSizeCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SquareCardCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuTypographyCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\MenuImageSizeCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GarlicRicePriceCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RiceMenuCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ChickenAdoboImageCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\BeefTapaImageCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PorkSisigImageCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TwoMenuImagesCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ThreeMenuImagesCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\iced-tea.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ImageLoadFixCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\IcedTeaFormatCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\RemoveIcedTeaCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarSpacingCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\DesignerLogoCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\ReceiptActionsCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloOptionsCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\VatFivePercentCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloDialogImageCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloPhotoRefresh\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloHaloNewPhotoCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\HaloRegularImageCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\CashQuickAmountsRemoved\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\PaymentSpacingCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SnackBistroBrandingCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoBackgroundCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SidebarLogoCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\LogoutBrandColorCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenSidebarBackgroundCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\SignInStyleCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\TaglineFontCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenActionButtonsCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\pork-sisig.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\chicken-adobo-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\beef-tapa-silog.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\sinigang-na-baboy.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\lumpia-shanghai.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\garlic-rice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\halo-halo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\halo-halo-regular.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\leche-flan.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\iced-tea.webp
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\calamansi-juice.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\restaurant-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\restaurant-logo-clean.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\snack-bistro-logo.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Food Ordering and Kitchen Queue System.exe
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Food Ordering and Kitchen Queue System.pdb
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\tinolang-manok-recipe-card.jpg
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\tinolang-manok-recipe-card.jpg
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\burger.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\burger.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\GreenAccentsCheck\Images\free-water.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Images\free-water.png
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ordering and Kitchen Queue System.exe.config
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ordering and Kitchen Queue System.csproj.SuggestedBindingRedirects.cache
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\MySqlConnector.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\System.Buffers.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\System.Memory.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\USER\source\repos\Food Ordering and Kitchen Queue System\Food Ordering and Kitchen Queue System\obj\Debug\Food Ord.570C0B30.Up2Date

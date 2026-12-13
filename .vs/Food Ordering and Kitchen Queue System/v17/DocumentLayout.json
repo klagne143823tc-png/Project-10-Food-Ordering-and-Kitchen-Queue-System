@@ -1,0 +1,627 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|c:\\users\\user\\source\\repos\\food ordering and kitchen queue system\\food ordering and kitchen queue system\\sign in.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\sign in.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\kitchen queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\kitchen queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\createaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\createaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\menu availabilty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\menu availabilty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\new order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\new order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\payment receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\payment receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\ready orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\ready orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\mysqldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\mysqldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\sign in.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\sign in.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\designprogresscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\designprogresscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\appscreenbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\appscreenbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\receipt preview.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:receipt preview.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\new order.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\new order.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\new order.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\new order.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\menu preview.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:menu preview.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\menuitemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\menuitemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\new order 3d preview.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:new order 3d preview.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\dashboard.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\dashboard.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\design-implementation-steps.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:design-implementation-steps.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\foodmenuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\foodmenuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\foodmenucatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\foodmenucatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\sinigang-na-baboy.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\sinigang-na-baboy.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\pork-sisig.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\pork-sisig.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\lumpia-shanghai.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\lumpia-shanghai.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\leche-flan.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\leche-flan.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\halo-halo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\halo-halo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\garlic-rice.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\garlic-rice.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\chicken-adobo-rice.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\chicken-adobo-rice.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\calamansi-juice.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\calamansi-juice.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\images\\beef-tapa-silog.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\images\\beef-tapa-silog.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\demopaymentqrcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\demopaymentqrcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\sign in.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D4A7FE14-3139-4E2B-BDD4-56915525E3EC}|Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System.csproj|solutionrelative:food ordering and kitchen queue system\\sign in.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\iced-tea.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Food Ordering and Kitchen Queue System\\Images\\iced-tea.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\food ordering and kitchen queue system\\databasesetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:food ordering and kitchen queue system\\databasesetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DatabaseSetupForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\DatabaseSetupForm.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\DatabaseSetupForm.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\DatabaseSetupForm.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\DatabaseSetupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:47:26.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T08:42:51.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateAccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\CreateAccountForm.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\CreateAccountForm.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\CreateAccountForm.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\CreateAccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:22:05.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sign in.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Sign in.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Sign in.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Sign in.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Sign in.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T08:34:28.554Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kitchen queue.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Kitchen queue.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Kitchen queue.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Kitchen queue.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Kitchen queue.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:38:23.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu availabilty.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Menu availabilty.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Menu availabilty.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Menu availabilty.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Menu availabilty.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:39:28.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "New Order.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\New Order.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\New Order.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\New Order.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\New Order.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:36:42.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Payment Receipt.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Payment Receipt.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Payment Receipt.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Payment Receipt.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Payment Receipt.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:37:43.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ready orders.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Ready orders.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Ready orders.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Ready orders.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Ready orders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:38:56.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reports.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Reports.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Reports.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Reports.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Reports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:39:47.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MySqlDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\MySqlDatabase.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\MySqlDatabase.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\MySqlDatabase.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\MySqlDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:46:22.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Sign in.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Sign in.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Sign in.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Sign in.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Sign in.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T10:59:12.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DesignProgressControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\DesignProgressControl.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\DesignProgressControl.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\DesignProgressControl.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\DesignProgressControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T01:48:58.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppScreenBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\AppScreenBuilder.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\AppScreenBuilder.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\AppScreenBuilder.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\AppScreenBuilder.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:44:29.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:08:51.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Dashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.Designer.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Dashboard.Designer.cs",
+              "ViewState": "AgIAAFgHAAAAAAAAAAAvwGwHAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T01:24:46.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Receipt Preview.svg",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Receipt Preview.svg",
+              "RelativeDocumentMoniker": "Receipt Preview.svg",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Receipt Preview.svg",
+              "RelativeToolTip": "Receipt Preview.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-30T03:21:05.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Program.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Program.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T10:59:33.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "New Order.resx",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\New Order.resx",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\New Order.resx",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\New Order.resx",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\New Order.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-11-30T07:23:33.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "New Order.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\New Order.Designer.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\New Order.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\New Order.Designer.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\New Order.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:23:31.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "New Order 3D Preview.svg",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\New Order 3D Preview.svg",
+              "RelativeDocumentMoniker": "New Order 3D Preview.svg",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\New Order 3D Preview.svg",
+              "RelativeToolTip": "New Order 3D Preview.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-30T02:34:33.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MenuItemCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\MenuItemCard.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\MenuItemCard.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\MenuItemCard.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\MenuItemCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T02:34:35.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Menu Preview.svg",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Menu Preview.svg",
+              "RelativeDocumentMoniker": "Menu Preview.svg",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Menu Preview.svg",
+              "RelativeToolTip": "Menu Preview.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-30T01:49:04.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Dashboard.resx",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.resx",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Dashboard.resx",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Dashboard.resx",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Dashboard.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-11-30T01:24:50.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DESIGN-IMPLEMENTATION-STEPS.md",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\DESIGN-IMPLEMENTATION-STEPS.md",
+              "RelativeDocumentMoniker": "DESIGN-IMPLEMENTATION-STEPS.md",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\DESIGN-IMPLEMENTATION-STEPS.md",
+              "RelativeToolTip": "DESIGN-IMPLEMENTATION-STEPS.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-30T01:48:56.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FoodMenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\FoodMenuItem.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\FoodMenuItem.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\FoodMenuItem.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\FoodMenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T01:48:59.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FoodMenuCatalog.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\FoodMenuCatalog.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\FoodMenuCatalog.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\FoodMenuCatalog.cs",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\FoodMenuCatalog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T03:20:57.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "sinigang-na-baboy.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\sinigang-na-baboy.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\sinigang-na-baboy.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\sinigang-na-baboy.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\sinigang-na-baboy.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:14.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "pork-sisig.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\pork-sisig.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\pork-sisig.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\pork-sisig.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\pork-sisig.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:13.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "lumpia-shanghai.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\lumpia-shanghai.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\lumpia-shanghai.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\lumpia-shanghai.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\lumpia-shanghai.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:12.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "leche-flan.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\leche-flan.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\leche-flan.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\leche-flan.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\leche-flan.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:11.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "iced-tea.png",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\iced-tea.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\iced-tea.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\iced-tea.png",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\iced-tea.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:11.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "halo-halo.png -  [English (United States)] - PNG [1344x756, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\halo-halo.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\halo-halo.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\halo-halo.png -  [English (United States)] - PNG [1344x756, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\halo-halo.png -  [English (United States)] - PNG [1344x756, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:10.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "garlic-rice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\garlic-rice.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\garlic-rice.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\garlic-rice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\garlic-rice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:09.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "chicken-adobo-rice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\chicken-adobo-rice.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\chicken-adobo-rice.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\chicken-adobo-rice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\chicken-adobo-rice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:08.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "calamansi-juice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\calamansi-juice.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\calamansi-juice.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\calamansi-juice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\calamansi-juice.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:06.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "beef-tapa-silog.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\beef-tapa-silog.png",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Images\\beef-tapa-silog.png",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Images\\beef-tapa-silog.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Images\\beef-tapa-silog.png -  [English (United States)] - PNG [172x172, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T02:34:02.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DemoPaymentQrControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\DemoPaymentQrControl.cs",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\DemoPaymentQrControl.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\DemoPaymentQrControl.cs [Design]",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\DemoPaymentQrControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T01:48:54.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Sign in.resx",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Sign in.resx",
+              "RelativeDocumentMoniker": "Food Ordering and Kitchen Queue System\\Sign in.resx",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Food Ordering and Kitchen Queue System\\Food Ordering and Kitchen Queue System\\Sign in.resx",
+              "RelativeToolTip": "Food Ordering and Kitchen Queue System\\Sign in.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-11-29T09:41:11.145Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
