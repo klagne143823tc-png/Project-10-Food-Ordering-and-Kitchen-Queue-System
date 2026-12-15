@@ -13,7 +13,7 @@
 - `Design Preview.svg` — picture preview of the dashboard style.
 - `Menu Preview.svg` and `Receipt Preview.svg` — menu and receipt picture previews.
 - `New Order 3D Preview.svg` — menu-card preview with the warm paper stack style and the same food photos used by the form.
-
+- Reviewed UI layout and box alignment
 ## Open and run it
 
 1. Open `Food Ordering and Kitchen Queue System.sln` in Visual Studio 2022.
